@@ -64,7 +64,6 @@ const Contact = () => {
         </div>
       </div>
 
-      {/* Footer */}
       <div className="mt-16 pt-8 border-t border-border text-center">
         <p className="text-sm text-muted-foreground">
           © 2024 João Silva. Desenvolvido com React e Tailwind CSS.

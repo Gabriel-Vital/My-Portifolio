@@ -3,12 +3,10 @@ const About = () => {
     <section id="sobre" className="py-20 section-padding">
       <div className="container-max">
         <div className="max-w-3xl mx-auto text-center">
-          {/* Section title */}
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-8">
             Sobre mim
           </h2>
           
-          {/* Content */}
           <div className="space-y-6 text-muted-foreground leading-relaxed">
             <p className="text-lg">
               Sou um estudante de programação dedicado e apaixonado por tecnologia. 
@@ -30,7 +28,6 @@ const About = () => {
             </p>
           </div>
 
-          {/* Skills or interests could go here */}
           <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
             {["JavaScript", "React", "TypeScript", "Node.js", "Python", "Git", "SQL", "CSS"].map((skill) => (
               <div

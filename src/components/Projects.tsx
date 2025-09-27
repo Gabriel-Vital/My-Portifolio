@@ -34,7 +34,6 @@ const Projects = () => {
   return (
     <section id="projetos" className="py-20 section-padding bg-muted/30">
       <div className="container-max">
-        {/* Section header */}
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
             Meus Projetos
@@ -44,7 +43,6 @@ const Projects = () => {
           </p>
         </div>
 
-        {/* Projects grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {projects.map((project, index) => (
             <ProjectCard

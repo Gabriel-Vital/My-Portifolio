@@ -39,12 +39,10 @@ const Header = () => {
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
       <nav className="section-padding container-max">
         <div className="flex items-center justify-between py-4">
-          {/* Logo/Nome */}
           <div className="font-semibold text-lg text-foreground">
-            João Silva
+            Gabriel de Sousa Vital
           </div>
 
-          {/* Navigation */}
           <div className="hidden md:flex items-center space-x-8">
             {navItems.map((item) => (
               <button
@@ -59,7 +57,6 @@ const Header = () => {
             ))}
           </div>
 
-          {/* Mobile menu toggle - simplified for now */}
           <div className="md:hidden">
             <button
               onClick={() => scrollToSection("contato")}

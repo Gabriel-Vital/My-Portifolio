@@ -20,7 +20,6 @@ const ProjectCard = ({
 }: ProjectCardProps) => {
   return (
     <div className="group bg-card border border-border rounded-lg overflow-hidden card-hover">
-      {/* Project Image Placeholder */}
       <div className="aspect-video bg-muted flex items-center justify-center">
         {imageUrl ? (
           <img
@@ -35,7 +34,6 @@ const ProjectCard = ({
         )}
       </div>
 
-      {/* Content */}
       <div className="p-6">
         <h3 className="text-lg font-semibold text-foreground mb-2">
           {title}
@@ -45,7 +43,6 @@ const ProjectCard = ({
           {description}
         </p>
 
-        {/* Technologies */}
         <div className="flex flex-wrap gap-2 mb-4">
           {technologies.map((tech, index) => (
             <span
@@ -57,7 +54,6 @@ const ProjectCard = ({
           ))}
         </div>
 
-        {/* Actions */}
         <div className="flex gap-3">
           <Button
             variant="outline"
