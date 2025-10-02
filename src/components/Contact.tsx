@@ -6,28 +6,27 @@ const Contact = () => {
     {
       icon: Mail,
       label: "Email",
-      value: "joao.silva@email.com",
-      href: "mailto:joao.silva@email.com",
+      value: "gabrieldesv109@email.com",
+      href: "mailto:gabrieldesv109@gmail.com",
     },
     {
       icon: Github,
       label: "GitHub",
-      value: "github.com/joaosilva",
-      href: "https://github.com/joaosilva",
+      value: "github.com/Gabriel-Vital",
+      href: "https://github.com/Gabriel-Vital",
     },
     {
       icon: Linkedin,
       label: "LinkedIn",
-      value: "linkedin.com/in/joaosilva",
-      href: "https://linkedin.com/in/joaosilva",
+      value: "https://www.linkedin.com/in/gabriel-de-sousa-vital-78002b2b6/",
+      href: "https://www.linkedin.com/in/gabriel-de-sousa-vital-78002b2b6/",
     },
   ];
 
   return (
     <section id="contato" className="py-20 section-padding">
       <div className="container-max">
-        <div className="max-w-2xl mx-auto text-center">
-          {/* Section header */}
+        <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
             Vamos conversar?
           </h2>
@@ -36,8 +35,7 @@ const Contact = () => {
             Entre em contato!
           </p>
 
-          {/* Contact links */}
-          <div className="space-y-4">
+          <div className="space-y-5">
             {contacts.map((contact, index) => {
               const Icon = contact.icon;
               return (
@@ -46,7 +44,7 @@ const Contact = () => {
                   variant="outline"
                   size="lg"
                   onClick={() => window.open(contact.href, "_blank")}
-                  className="w-full max-w-md group justify-start"
+                  className="w-full group justify-start"
                 >
                   <Icon className="w-5 h-5 mr-3 group-hover:scale-110 transition-transform" />
                   <div className="text-left">
@@ -62,12 +60,6 @@ const Contact = () => {
             })}
           </div>
         </div>
-      </div>
-
-      <div className="mt-16 pt-8 border-t border-border text-center">
-        <p className="text-sm text-muted-foreground">
-          © 2024 João Silva. Desenvolvido com React e Tailwind CSS.
-        </p>
       </div>
     </section>
   );

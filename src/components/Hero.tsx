@@ -15,12 +15,13 @@ const Hero = () => {
         <div className="text-center space-y-8">
           <div className="space-y-6">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground">
-              Olá, eu sou{" "}
+              Olá, eu sou{" "} 
               <span className="text-gradient">Gabriel de Sousa Vital</span>
+              😊
             </h1>
             
             <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              Estudante de programação apaixonado por criar soluções digitais inovadoras
+              Aqui está uma pequena apresentação de quem eu sou e do que eu posso fazer!
             </p>
           </div>
 

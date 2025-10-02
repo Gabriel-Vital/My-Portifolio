@@ -1,33 +1,23 @@
+import digitalCook from "../assets/siteimage.png"
+import analyzeCode from "../assets/analisador-codigo.png"
 import ProjectCard from "./ProjectCard";
-
 const Projects = () => {
   const projects = [
     {
-      title: "Sistema de Gerenciamento",
-      description: "Sistema web para gerenciamento de tarefas e projetos com interface intuitiva e design responsivo.",
-      technologies: ["React", "TypeScript", "Tailwind"],
-      githubUrl: "https://github.com/joaosilva/sistema-gerenciamento",
-      liveUrl: "https://sistema-demo.vercel.app",
+      title: "Digital Cook",
+      description: "Sistema web para criação de receitas, administradores podem criar, atualizar e deletar receitas. Front feito pelo lovable, projeto foi criado no intuito de aprender e masterizar o backend.",
+      technologies: ["React", "TypeScript", "Tailwind", "Node", "Prisma"],
+      githubUrl: "https://github.com/Gabriel-Vital/projeto-receitas-front.git",
+      liveUrl: "https://projeto-receitas-front.vercel.app",
+      imageUrl: digitalCook
     },
     {
-      title: "API REST com Node.js",
-      description: "API completa com autenticação, CRUD e documentação automática usando tecnologias modernas.",
-      technologies: ["Node.js", "Express", "MongoDB"],
-      githubUrl: "https://github.com/joaosilva/api-nodejs",
-    },
-    {
-      title: "App de Clima",
-      description: "Aplicação que consome APIs externas para mostrar informações meteorológicas com interface limpa.",
-      technologies: ["JavaScript", "CSS", "API"],
-      githubUrl: "https://github.com/joaosilva/app-clima",
-      liveUrl: "https://clima-app-demo.netlify.app",
-    },
-    {
-      title: "Calculadora Avançada",
-      description: "Calculadora com histórico de operações e interface moderna, desenvolvida para praticar lógica.",
-      technologies: ["React", "CSS Modules"],
-      githubUrl: "https://github.com/joaosilva/calculadora",
-      liveUrl: "https://calculadora-demo.surge.sh",
+      title: "Analisador de código com gemini",
+      description: "Um simples sistema que análisa um código informa um ou mais problemas nesse código, informando logo depois uma solução.",
+      technologies: ["React", "Api gemini"],
+      githubUrl: "https://github.com/Gabriel-Vital/analisador-de-codigo-gemini.git",
+      liveUrl: "https://analisador-de-codigo-gemini.vercel.app",
+      imageUrl: analyzeCode
     },
   ];
 
@@ -51,6 +41,8 @@ const Projects = () => {
             />
           ))}
         </div>
+
+        <div className="text-center text-3xl text-muted-foreground max-w-2xl mx-auto pt-12">Mais projetos estão sendo feitos!</div>
       </div>
     </section>
   );

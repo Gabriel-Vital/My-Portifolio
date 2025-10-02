@@ -13,7 +13,7 @@ const Header = () => {
   useEffect(() => {
     const handleScroll = () => {
       const sections = navItems.map(item => document.getElementById(item.id));
-      const scrollPosition = window.scrollY + 100;
+      const scrollPosition = window.scrollY + 300;
 
       for (let i = sections.length - 1; i >= 0; i--) {
         const section = sections[i];
@@ -38,11 +38,7 @@ const Header = () => {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
       <nav className="section-padding container-max">
-        <div className="flex items-center justify-between py-4">
-          <div className="font-semibold text-lg text-foreground">
-            Gabriel de Sousa Vital
-          </div>
-
+        <div className="flex justify-center items-center py-4">
           <div className="hidden md:flex items-center space-x-8">
             {navItems.map((item) => (
               <button
@@ -57,14 +53,6 @@ const Header = () => {
             ))}
           </div>
 
-          <div className="md:hidden">
-            <button
-              onClick={() => scrollToSection("contato")}
-              className="text-sm text-muted-foreground hover:text-foreground transition-colors"
-            >
-              Contato
-            </button>
-          </div>
         </div>
       </nav>
     </header>
