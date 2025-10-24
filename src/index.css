@@ -1,9 +1,8 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap");
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
 
 @layer base {
   :root {
@@ -30,6 +29,19 @@
     --popover-foreground: 220 13% 18%;
     --radius: 0.75rem;
   }
+
+  .dark {
+    --background: 220 13% 18%;
+    --foreground: 0 0% 100%;
+    --card: 220 13% 20%;
+    --card-foreground: 0 0% 100%;
+    --muted: 220 13% 30%;
+    --muted-foreground: 220 13% 80%;
+    --border: 220 13% 40%;
+    --input: 220 13% 40%;
+    --accent: 213 89% 60%;
+    --accent-foreground: 0 0% 100%;
+  }
 }
 
 @layer base {
@@ -39,7 +51,7 @@
 
   body {
     @apply bg-background text-foreground;
-    font-family: 'Inter', sans-serif;
+    font-family: "Inter", sans-serif;
     scroll-behavior: smooth;
   }
 }
@@ -48,31 +60,31 @@
   .section-padding {
     @apply px-6 sm:px-8 lg:px-12 xl:px-16;
   }
-  
+
   .container-max {
     @apply max-w-6xl mx-auto;
   }
-  
+
   .text-gradient {
     @apply bg-gradient-to-r from-primary to-primary-light bg-clip-text text-transparent;
   }
-  
+
   .card-hover {
     @apply transition-all duration-300 hover:shadow-lg hover:-translate-y-1;
   }
-  
+
   .nav-link {
     @apply text-muted-foreground hover:text-foreground transition-colors duration-200 relative;
   }
-  
+
   .nav-link.active {
     @apply text-foreground;
   }
-  
+
   .nav-link::after {
     @apply content-[''] absolute bottom-0 left-0 w-0 h-0.5 bg-primary transition-all duration-300;
   }
-  
+
   .nav-link:hover::after,
   .nav-link.active::after {
     @apply w-full;

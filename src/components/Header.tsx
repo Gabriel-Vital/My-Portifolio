@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import ThemeToggle from "./themetoggle";
 
 const Header = () => {
   const [activeSection, setActiveSection] = useState("inicio");
@@ -12,7 +13,7 @@ const Header = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = navItems.map(item => document.getElementById(item.id));
+      const sections = navItems.map((item) => document.getElementById(item.id));
       const scrollPosition = window.scrollY + 300;
 
       for (let i = sections.length - 1; i >= 0; i--) {
@@ -51,8 +52,10 @@ const Header = () => {
                 {item.label}
               </button>
             ))}
+            <div className="absolute top-2 right-4">
+              <ThemeToggle />
+            </div>
           </div>
-
         </div>
       </nav>
     </header>

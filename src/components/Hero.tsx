@@ -1,5 +1,6 @@
 import { ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import ThemeToggle from "./themetoggle";
 
 const Hero = () => {
   const scrollToProjects = () => {
@@ -10,27 +11,27 @@ const Hero = () => {
   };
 
   return (
-    <section id="inicio" className="min-h-screen flex items-center section-padding">
+    <section
+      id="inicio"
+      className="min-h-screen flex items-center section-padding"
+    >
       <div className="container-max w-full">
         <div className="text-center space-y-8">
           <div className="space-y-6">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground">
-              Olá, eu sou{" "} 
+              Olá, eu sou{" "}
               <span className="text-gradient">Gabriel de Sousa Vital</span>
               😊
             </h1>
-            
+
             <p className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-              Aqui está uma pequena apresentação de quem eu sou e do que eu posso fazer!
+              Aqui está uma pequena apresentação de quem eu sou e do que eu
+              posso fazer!
             </p>
           </div>
 
           <div className="pt-4">
-            <Button
-              onClick={scrollToProjects}
-              size="lg"
-              className="group"
-            >
+            <Button onClick={scrollToProjects} size="lg" className="group">
               Ver meus projetos
               <ChevronDown className="ml-2 w-4 h-4 transition-transform group-hover:translate-y-1" />
             </Button>
